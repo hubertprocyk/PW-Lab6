@@ -1,0 +1,39 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="PW_Lab6.MainWindow"
+        Title="Gdzie jest dydelf?"
+        Width="640"
+        Height="580">
+  <StackPanel Margin="20" Spacing="10">
+    <TextBlock FontSize="32">Gdzie jest dydelf?</TextBlock>
+    
+    <TextBlock Text="Szerokość planszy (3-10):" />
+    <NumericUpDown x:Name="WidthInput" Minimum="3" Maximum="10" Value="3"
+                   ValueChanged="Inputs_ValueChanged" />
+
+    <TextBlock Text="Wysokość planszy (3-10):" />
+    <NumericUpDown x:Name="HeightInput" Minimum="3" Maximum="10" Value="3"
+                   ValueChanged="Inputs_ValueChanged" />
+
+    <TextBlock Text="Czas gry (10-60 sekund):" />
+    <NumericUpDown x:Name="TimeInput" Minimum="10" Maximum="60" Value="30" />
+
+    <TextBlock Text="Liczba Dydelfów (1-6):" />
+    <NumericUpDown x:Name="DydelfyInput" Minimum="1" Maximum="6" Value="1"
+                   ValueChanged="Inputs_ValueChanged" />
+
+    <TextBlock Text="Liczba Szopów (3-8):" />
+    <NumericUpDown x:Name="SzopyInput" Minimum="3" Maximum="8" Value="3"
+                   ValueChanged="Inputs_ValueChanged" />
+
+    <TextBlock Text="Liczba Krokodyli (0-1):" />
+    <NumericUpDown x:Name="KrokodyleInput" Minimum="0" Maximum="1" Value="0"
+                   ValueChanged="Inputs_ValueChanged" />
+
+    <Button x:Name="StartButton" Content="Start" Click="StartButton_Click" />
+    <Button Content="Zakończ" Click="ExitButton_Click" />
+  </StackPanel>
+</Window>
